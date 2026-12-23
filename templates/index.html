@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Micros Santa Cruz</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="stylesheet" href="/static/estilo.css"></head><body>
+<header><h1>¿A dónde vas?</h1><p>Transporte público de Santa Cruz (datos de ejemplo)</p></header>
+<nav><button data-v="buscar">Buscar</button><button data-v="linea">Línea y mapa</button><button data-v="cuenta">Ingresar</button></nav>
+<main>
+<section id="buscar"><label>Origen <select id="origen"></select></label><label>Destino <select id="destino"></select></label>
+<label><input type="checkbox" id="est"> Soy estudiante</label><button id="ir">Buscar línea</button><div id="res"></div></section>
+<section id="linea" hidden><select id="ruta" aria-label="Línea"></select><select id="parada" aria-label="Tu parada"></select>
+<p id="aviso" role="status"></p><div id="mapa"></div><div id="info"></div></section>
+<section id="cuenta" hidden>
+<div id="login"><label>Correo <input id="correo" type="email"></label><label>Contraseña <input id="clave" type="password"></label><button id="entrar">Ingresar</button></div>
+<div id="conductor" hidden><h2>Modo conductor</h2><p id="estado">Ubicación: desactivada</p><button id="gps">Compartir mi ubicación</button><button id="demo">Recorrido de prueba (simulado)</button><button id="parar">Dejar de compartir</button></div>
+<div id="panel" hidden></div><button id="salir" hidden>Cerrar sesión</button><p id="msg" role="alert"></p></section>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script><script src="/static/app.js"></script>
+</body></html>

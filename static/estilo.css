@@ -1,0 +1,7 @@
+body{font-family:system-ui,sans-serif;margin:0;background:#f5f7fb;color:#14213d}
+header{background:#1745a2;color:#fff;padding:1rem}h1{margin:0;font-size:1.4rem}
+main,nav{max-width:600px;margin:auto;padding:.5rem 1rem}nav{display:flex;gap:.5rem}
+button,select,input{font:inherit;padding:.6rem;margin:.25rem 0;width:100%;box-sizing:border-box;border:1px solid #9aa8c7;border-radius:8px}
+input[type=checkbox]{width:auto}button{background:#1745a2;color:#fff;border:0;cursor:pointer}
+article{background:#fff;border-radius:10px;padding:.2rem 1rem;margin:.5rem 0}
+#mapa{height:300px}pre{overflow-x:auto;font-size:.75rem}
